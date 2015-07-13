@@ -5,21 +5,21 @@
 
 `<img src=“LOCATION IMAGE “ alt=“ PUT HERE DESCRIPTION OF IMAGE“ > `
 
-* Always "inline" level (Can't be centered with text-align)
+* Always "inline" level (_Can't be centered with text-align_)
 
-1. To center:
+**To center:**
 
 `display: block;`
 
 `margin:auto;`
 
-* When added to list: 
+**When added to list:**
 
-1. remove bullet points: 
+remove bullet points: 
 
 `list-style-type: none;`
 
-2. remove padding: 
+remove padding: 
 
 `padding: 0;`
 
