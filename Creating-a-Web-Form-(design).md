@@ -8,6 +8,7 @@
 </form>
 ```
 
+
 **different input types: **
 
 ```html
@@ -18,6 +19,7 @@
 <input type="password"> password
 <input type="submit"> submit button
 ```
+
 
 **Multiple lines of text:**
 
@@ -33,6 +35,7 @@ using `<textarea> </textarea>`
 
 Note: you can change width and height for textarea with `border `and `margin`
 
+
 **Attributes `for` and `id`**
 
 value in `for` and `id` should be the same to associate label and input (each `for` and `id` has to be unique on the page)
@@ -45,7 +48,10 @@ value in `for` and `id` should be the same to associate label and input (each `f
 </form>
 ```
 
+
+
 **Adding a checkbox**
+
 newsletter label and input are better on the same line!
 
 ```html
@@ -61,6 +67,7 @@ input[type=checkbox], label[for=newsletter] {
 }
 ```
 
+
 ### Styling forms in CSS
 
 labels and inputs are inline-level tags, better to display them on top of each other like block-level instead of side-by-side.
@@ -70,6 +77,7 @@ label, input {
   display: block;
 }
 ```
+
 
 **Adding space between labels and input**
 
@@ -82,6 +90,7 @@ input {
   margin-bottom: ...px;
 }
 ```
+
 
 **Adjusting submit button with `attribute selector`**
 
@@ -98,6 +107,7 @@ input[type=submit] {
 
 type = name of the attribute
 submit = value of the attribute
+
 
 **Styling inputs with the `attribute selector`**
 
