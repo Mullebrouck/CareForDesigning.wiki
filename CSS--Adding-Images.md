@@ -11,7 +11,7 @@
 
 `display: block;`
 
-`margin:auto;`
+`margin:0 auto 0 auto;`
 
 **When added to list:**
 
