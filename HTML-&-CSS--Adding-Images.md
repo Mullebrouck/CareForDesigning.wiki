@@ -1,0 +1,81 @@
+## content images
+- Actual images on page that are necessary
+- display logo/site
+(put them in one folder)
+
+`<img src=“LOCATION IMAGE “ alt=“ PUT HERE DESCRIPTION OF IMAGE“ > `
+
+* Always "inline" level (_Can't be centered with text-align_)
+
+**To center:**
+
+`  display: block;`
+
+`  margin:0 auto 0 auto;`
+
+**When added to list:**
+
+  remove bullet points: 
+
+`  list-style-type: none;`
+
+  remove padding: 
+
+`  padding: 0;`
+
+
+## layout images  
+- part of background to make layout nicer
+
+* only added in CSS
+
+`background-color:` (_needs to be set in case image does not load_)
+
+`background-image: url(PATH TO IMAGE FILE);`
+
+`background-position: *first word*: top,center or bottom *Second word*: left, center or right;`
+
+`background-repeat: repeat;`
+
+**other values:**
+
+repeat-x: tile image horizontally
+
+repeat-y: tile image vertically
+
+no-repeat: don't repeat anything
+
+### Or put background in one line:
+
+`background: COLOR IMAGE POSITION REPEAT;`
+
+
+**Writing on top of background images**
+
+Create empty div container that contains background and put text tags in it. 
+
+  + Create div tag with class in HTML
+
+`<div class="NAME OF CLASS">`
+
+`   <h1,h2,h3,...> TEXT ON TOP OF BACKGROUND </h1,...>`
+
+`<\div>`
+
+  + Adjust CSS
+
+     `.NAME OF CLASS {`
+
+       ` width: ;`
+
+       ` height: ;`
+
+       ` background: COLOR IMAGE POSITION REPEAT;`
+
+     `}`
+
+
+
+
+## user interface images
+- help to understand the content of the page
