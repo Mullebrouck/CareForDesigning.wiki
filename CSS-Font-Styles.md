@@ -3,7 +3,7 @@
 ```css
 font-family: Helvetica, Arial, "Times New Roman", sans-serif;
 ```
-Note: _Use quotes if fonts are made out of several words!
+Note: _Use quotes if fonts are made out of several words!_
 
 **Reset default browser font styles:**
 
