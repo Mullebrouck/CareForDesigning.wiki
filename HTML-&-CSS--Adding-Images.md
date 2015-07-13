@@ -45,9 +45,11 @@ repeat-y: tile image vertically
 
 no-repeat: don't repeat anything
 
+
 ### Or put background in one line:
 
 `background: COLOR IMAGE POSITION REPEAT;`
+
 
 
 **Writing on top of background images**
