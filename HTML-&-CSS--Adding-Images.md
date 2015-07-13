@@ -3,25 +3,32 @@
 - display logo/site
 (put them in one folder)
 
-`<img src=“LOCATION IMAGE “ alt=“ PUT HERE DESCRIPTION OF IMAGE“ > `
+```
+<img src=“LOCATION IMAGE “ alt=“ PUT HERE DESCRIPTION OF IMAGE“ >
+```
 
 * Always "inline" level (_Can't be centered with text-align_)
 
 **To center:**
 
-`  display: block;`
-
-`  margin:0 auto 0 auto;`
+```
+display: block;
+margin: 0 auto 0 auto;
+```
 
 **When added to list:**
 
   remove bullet points: 
 
-`  list-style-type: none;`
+```
+list-style-type: none;
+```
 
-  remove padding: 
+remove padding: 
 
-`  padding: 0;`
+```
+padding: 0;
+```
 
 
 ## layout images  
@@ -29,13 +36,12 @@
 
 * only added in CSS
 
-`background-color:` (_needs to be set in case image does not load_)
-
-`background-image: url(PATH TO IMAGE FILE);`
-
-`background-position: *first word*: top,center or bottom *Second word*: left, center or right;`
-
-`background-repeat: repeat;`
+```
+background-color: (_needs to be set in case image does not load_)
+background-image: url(PATH TO IMAGE FILE);
+background-position: *first word*: top,center or bottom *Second word*: left, center or right;
+background-repeat: repeat;
+```
 
 **other values:**
 
@@ -48,7 +54,9 @@ no-repeat: don't repeat anything
 
 ### Or put background in one line:
 
-`background: COLOR IMAGE POSITION REPEAT;`
+```
+background: COLOR IMAGE POSITION REPEAT;
+```
 
 
 
@@ -58,23 +66,46 @@ Create empty div container that contains background and put text tags in it.
 
   + Create div tag with class in HTML
 
-`<div class="NAME OF CLASS">`
-
-`   <h1,h2,h3,...> TEXT ON TOP OF BACKGROUND </h1,...>`
-
-`<\div>`
+```
+<div class="NAME OF CLASS">
+  <h1,h2,h3,...> TEXT ON TOP OF BACKGROUND </h1,...>
+<\div>
+```
 
   + Adjust CSS
 
-     `.NAME OF CLASS {`
+```
+.NAME OF CLASS {
+  width: ;
+  height: ;
+  background: COLOR IMAGE POSITION REPEAT;
+}
+```
 
-       ` width: ;`
 
-       ` height: ;`
+## Floating images
+- used when you want to put text and images next to each other
 
-       ` background: COLOR IMAGE POSITION REPEAT;`
+* put content you want to have together in a `<li>`
 
-     `}`
+example: 
+
+```
+<ul class="NAME OF CLASS">
+   <li>
+       <img src="....">
+       <h3><a href=".....">CONTENT</a></h3>
+       <p> </p>
+   </li>
+</ul>
+```
+
+```
+.NAME OF CLASS img {
+  float: left;
+  padding-right: 10px; (to make sure you have some space between image and text)
+}
+```
 
 
 
